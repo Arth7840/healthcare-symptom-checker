@@ -1,0 +1,19 @@
+{
+  "name": "healthcare-symptom-checker",
+  "version": "1.0.0",
+  "description": "Symptom checker using Node, Express and OpenAI (educational only)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.25.0",
+    "@google/generative-ai": "^0.24.1",
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "openai": "^6.3.0"
+  }
+}

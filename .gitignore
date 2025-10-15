@@ -1,0 +1,9 @@
+# Dependencies
+/node_modules
+
+# Environment Files (CRITICAL: prevents exposing your Hugging Face Token)
+.env
+
+# Logs and temporary files
+npm-debug.log*
+.DS_Store
